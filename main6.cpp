@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <cmath>
 using namespace std;
 
 int main() {
@@ -26,6 +27,30 @@ int main() {
     cout << "This text have " << text.size() << " letters" << "\n\n\n";
 
     string Text = "Hello";
-    cout << Text[0];
+    cout << Text[0] << "\n\n\n";
+
+    string x = "10";
+    string y = "20";
+    cout << x+y << endl;
+    cout << stoi(x) + stoi(y) << "\n\n\n";
+
+    string price = "9.99";
+    double myPrice = stod(price);
+    cout << myPrice*2 << "\n\n\n";
+
+    int score = 100;
+    string text2 = "Score is: " + to_string(score);
+
+    cout << text2 << "\n\n\n";
+
+
+    cout << max(5, 10) << endl;
+    cout << min(5, 10) << "\n\n\n";
+
+    cout << sqrt(64) << endl;
+    cout << round(2.6) << endl;
+    cout << log(2) << "\n\n\n";
+
+
     return 0;
 }
