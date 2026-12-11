@@ -32,5 +32,19 @@ int main(){
         cout << "Good evening";
     }
     cout << "\n\n\n";
-    return 0;
+
+    int time_2 = 20;
+    bool isDay = time > 18;
+    if(isDay){
+        cout << "Good day";
+    }
+    else{
+        cout << "Good evening";
+    }
+    cout << "\n\n\n";
+
+    int time_3 = 16;
+
+    /*if(time_3)
+    return 0; */
 }
